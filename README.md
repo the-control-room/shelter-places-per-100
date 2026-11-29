@@ -1,6 +1,6 @@
 # Shelter places per 100 people
 
-The calculation behind The Control Room's video on civil-defence shelter counts.
+The calculation behind The Control Room's video on civil-defence shelter counts: [If Your Phone Says "Seek Immediate Shelter", Do You Have One?](https://youtu.be/piyAxB9_dr4) (public from 30 November 2026, 18:00 Istanbul time).
 
 It does one thing. It takes the number of shelter places a government publishes, divides it by the country's population for the same year, and prints the result with the document and page each number comes from. It estimates nothing and fills no gaps: a country without an official count is not in the table.
 
