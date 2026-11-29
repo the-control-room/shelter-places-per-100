@@ -1,0 +1,14 @@
+key,iso3,country,year,population_year,places,kind,counts,official_percent,official_population,tolerance,source,page,grade
+che-2022,CHE,Switzerland,2022,,9300000,places,"Places in blast and NBC shelters; the law requires one per inhabitant",107,8700000,1.0,"BABS, Konzept Schutzbauten (1 May 2023)",p. 9,A
+fin-2022,FIN,Finland,2022,,4790426,places,"Places in Rescue Act civil defence shelters, workplaces and public shelters included",,5548241,,"Ministry of the Interior of Finland, report VN 2023:57","annex 2, p. 90",A
+swe-2026,SWE,Sweden,2026,2025,7000000,places,"Places in skyddsrum; none built since 2002",,,,"Government of Sweden, Prop. 2025/26:142",p. 21,A
+dnk-2024,DNK,Denmark,2024,,3680747,places,"Places counted on 19 June 2024; 3,437,760 of them in sikringsrum that the owner makes ready in a crisis",,,,"Folketinget, FOU Bilag 205 (count of 19 June 2024)",table,A
+nor-2026,NOR,Norway,2026,2025,2500000,places,"Places in public and private tilfluktsrom; building duty paused since 1998",45,,1.0,"Norwegian Ministry of Justice, horingsnotat (June 2026)",p. 38,A
+pol-2022,POL,Poland,2022,,1428369,places,"Places in shelters (schrony) and hiding places (ukrycia)",3.8,,0.2,"NIK, audit P/23/061",p. 77,A
+deu-2026,DEU,Germany,2026,2025,477273,places,"Places in the 578 public shelters still designated; the government calls them not functional",,,,"Bundestag, Drucksache 21/9008 (10 Nov 2026)",p. 3,A
+pol-2022-temporary,POL,Poland,2022,,49241916,wider,"Places of temporary shelter (miejsca doraznego schronienia)",,,,"NIK, audit P/23/061",p. 77,A
+usa-1970,USA,United States,1970,,194774000,historic,"Fallout shelter spaces identified by 30 June 1970",,,,"GAO, B-133209 (26 Oct 1971)",p. 16,A
+usa-1970-stocked,USA,United States,1970,,103414000,historic,"Of those, spaces stocked with supplies by 30 June 1970",,,,"GAO, B-133209 (26 Oct 1971)",p. 16,A
+usa-1977,USA,United States,1977,,230000000,historic,"Fallout shelter spaces identified; the report says 'almost 230 million'",,,,"GAO, LCD-76-464 (8 Aug 1977)",p. 32,A
+kor-2026,KOR,South Korea,2026,2025,144680934,designated,"Stated capacity of 17,249 designated shelters in use: basements, car parks, stations; one place per square metre",,,,"MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py",our sum,A
+kor-2026-built,KOR,South Korea,2026,2025,31396,designated,"Of those, capacity of the 248 government-supported shelters built for the purpose",,,,"MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py",our sum,A

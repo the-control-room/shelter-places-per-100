@@ -1,0 +1,11 @@
+file sha256       : 0733f7309c901ec3f2350a708d4102e6eea0c5e6f1da427476e798231f346744
+rows              : 18861 {'사용중': 17249, '사용중지': 1597, '일시중지': 15}
+latest 최종수정시점: 2026-11-27 19:41:25
+in operation      : 17249 (underground 17157 )
+public / gov      : 17001 / 248
+area m2           : 144706599
+capacity persons  : 144680934  (public 144649538, gov 31396)
+per 100 residents (MOIS 2025-12-31 51117378): 283.0
+per 100 people    (World Bank 2025 51684564): 279.9
+Seoul             : 2901 facilities, 30039644 persons, 323.0 per 100 residents
+unknown province  : 0

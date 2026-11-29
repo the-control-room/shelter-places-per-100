@@ -1,0 +1,14 @@
+key,iso3,country,year,kind,places,population_year,population,per_100,source,page,grade
+che-2022,CHE,Switzerland,2022,places,9300000,2022,8777088,105.96,"BABS, Konzept Schutzbauten (1 May 2023)",p. 9,A
+fin-2022,FIN,Finland,2022,places,4790426,2022,5556106,86.22,"Ministry of the Interior of Finland, report VN 2023:57","annex 2, p. 90",A
+swe-2026,SWE,Sweden,2026,places,7000000,2025,10596620,66.06,"Government of Sweden, Prop. 2025/26:142",p. 21,A
+dnk-2024,DNK,Denmark,2024,places,3680747,2024,5976992,61.58,"Folketinget, FOU Bilag 205 (count of 19 June 2024)",table,A
+nor-2026,NOR,Norway,2026,places,2500000,2025,5610870,44.56,"Norwegian Ministry of Justice, horingsnotat (June 2026)",p. 38,A
+pol-2022,POL,Poland,2022,places,1428369,2022,36821749,3.88,"NIK, audit P/23/061",p. 77,A
+deu-2026,DEU,Germany,2026,places,477273,2025,83491249,0.57,"Bundestag, Drucksache 21/9008 (10 Nov 2026)",p. 3,A
+kor-2026,KOR,South Korea,2026,designated,144680934,2025,51684564,279.93,"MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py",our sum,A
+kor-2026-built,KOR,South Korea,2026,designated,31396,2025,51684564,0.06,"MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py",our sum,A
+pol-2022-temporary,POL,Poland,2022,wider,49241916,2022,36821749,133.73,"NIK, audit P/23/061",p. 77,A
+usa-1977,USA,United States,1977,historic,230000000,1977,220239000,104.43,"GAO, LCD-76-464 (8 Aug 1977)",p. 32,A
+usa-1970,USA,United States,1970,historic,194774000,1970,205052000,94.99,"GAO, B-133209 (26 Oct 1971)",p. 16,A
+usa-1970-stocked,USA,United States,1970,historic,103414000,1970,205052000,50.43,"GAO, B-133209 (26 Oct 1971)",p. 16,A

@@ -1,0 +1,4 @@
+key,iso3,country,year,population_year,places,kind,counts,o
+che-2022,CHE,Switzerland,2022,,9300000,places,"Places in b
+fin-2022,FIN,Finland,2022,,4790426,places,"Places in Rescu
+swe-2026,SWE,Sweden,2026,2025,7000000,places,"Places in sk

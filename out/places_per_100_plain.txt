@@ -1,0 +1,27 @@
+Places in shelters, as counted by the state
+  country          year        places    population  per 100
+  Switzerland      2022     9,300,000     8,777,088      106
+  Finland          2022     4,790,426     5,556,106       86
+  Sweden           2026     7,000,000    10,596,620       66
+  Denmark          2024     3,680,747     5,976,992       62
+  Norway           2026     2,500,000     5,610,870       45
+  Poland           2022     1,428,369    36,821,749     3.88
+  Germany          2026       477,273    83,491,249     0.57
+
+South Korea, capacity listed in the government's open shelter file (our sum)
+  country          year        places    population  per 100
+  South Korea      2026   144,680,934    51,684,564      280
+  South Korea      2026        31,396    51,684,564     0.06
+
+A wider count the same state also publishes
+  country          year        places    population  per 100
+  Poland           2022    49,241,916    36,821,749      134
+
+United States, fallout spaces identified in existing buildings
+  country          year        places    population  per 100
+  United States    1977   230,000,000   220,239,000      104
+  United States    1970   194,774,000   205,052,000       95
+  United States    1970   103,414,000   205,052,000       50
+
+3 rows state their own percentage; all 3 match our division.
+Population: World Bank SP.POP.TOTL, CC BY 4.0.

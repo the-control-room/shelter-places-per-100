@@ -1,0 +1,10 @@
+{
+  "source": "World Bank, World Development Indicators",
+  "indicator": "SP.POP.TOTL",
+  "licence": "CC BY 4.0",
+  "url": "https://api.worldbank.org/v2/country/CHE;FIN;SWE;NOR;DNK;DEU;POL;ISR;USA;KOR;JPN;SGP;GBR;TUR;EST;LVA;LTU/indicator/SP.POP.TOTL?format=json&per_page=20000",
+  "world_bank_last_updated": "2026-11-11",
+  "fetched_utc": "2026-11-28T22:14:34Z",
+  "rows": 1122,
+  "csv_sha256": "1795fd2083059874484321197f36f2c79436341ded97eb0af9ef1f6fe1ee075c"
+}

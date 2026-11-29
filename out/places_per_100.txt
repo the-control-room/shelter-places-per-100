@@ -1,0 +1,27 @@
+Places in shelters, as counted by the state
+  country          year        places    population  per 100   source
+  Switzerland      2022     9,300,000     8,777,088      106   BABS, Konzept Schutzbauten (1 May 2023), p. 9
+  Finland          2022     4,790,426     5,556,106       86   Ministry of the Interior of Finland, report VN 2023:57, annex 2, p. 90
+  Sweden           2026     7,000,000    10,596,620       66   Government of Sweden, Prop. 2025/26:142, p. 21 [population 2025]
+  Denmark          2024     3,680,747     5,976,992       62   Folketinget, FOU Bilag 205 (count of 19 June 2024), table
+  Norway           2026     2,500,000     5,610,870       45   Norwegian Ministry of Justice, horingsnotat (June 2026), p. 38 [population 2025]
+  Poland           2022     1,428,369    36,821,749     3.88   NIK, audit P/23/061, p. 77
+  Germany          2026       477,273    83,491,249     0.57   Bundestag, Drucksache 21/9008 (10 Nov 2026), p. 3 [population 2025]
+
+South Korea, capacity listed in the government's open shelter file (our sum)
+  country          year        places    population  per 100   source
+  South Korea      2026   144,680,934    51,684,564      280   MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py, our sum [population 2025]
+  South Korea      2026        31,396    51,684,564     0.06   MOIS open data 15044951 (file of 27 Nov 2026), summed by korea/korea_shelters.py, our sum [population 2025]
+
+A wider count the same state also publishes
+  country          year        places    population  per 100   source
+  Poland           2022    49,241,916    36,821,749      134   NIK, audit P/23/061, p. 77
+
+United States, fallout spaces identified in existing buildings
+  country          year        places    population  per 100   source
+  United States    1977   230,000,000   220,239,000      104   GAO, LCD-76-464 (8 Aug 1977), p. 32
+  United States    1970   194,774,000   205,052,000       95   GAO, B-133209 (26 Oct 1971), p. 16
+  United States    1970   103,414,000   205,052,000       50   GAO, B-133209 (26 Oct 1971), p. 16
+
+3 rows state their own percentage; all 3 match our division.
+Population: World Bank SP.POP.TOTL, CC BY 4.0.
